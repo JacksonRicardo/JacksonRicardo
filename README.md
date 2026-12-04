@@ -107,6 +107,9 @@ Profissional de Tecnologia da Informação com **+5 anos de experiência** conec
 ## 📈 Estatísticas no GitHub
 
 <p align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=JacksonRicardo&count_private=true&show_icons=true&theme=omni&hide_border=true" alt="GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JacksonRicardo&layout=compact&theme=omni&hide_border=true" alt="Top Languages" />
+  <img src="./profile-summary-card-output/github_dark/0-profile-details.svg" alt="Detalhes do Perfil no GitHub" />
+</p>
+<p align="center">
+  <img src="./profile-summary-card-output/github_dark/3-stats.svg" alt="Estatísticas do GitHub" />
+  <img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Linguagens Mais Usadas" />
 </p>
